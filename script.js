@@ -1,10 +1,15 @@
-function sayHELLO(){
-  var response = prompt("What is your name?");
-  alert("Hello," + response +"Have a good day!");
+function sayHello() {
+    var response = prompt("What is your name?");
+    alert("Hello, " + response + ", have a good day!");
+}
+function showTopic() {
+    var x = document.getElementById("id");
+    x.style, fontSize = "25px";
+    x.style.color = "red";
 }
 
-function showTopic(){
-  var x = document.getElementByID('demo');
-  x.style.fontSize = "25px";
-  x.style.color = "red";
+function add(a, b) {
+    return a + b;
 }
+console.log(add(20, 30));
+console.log(add(100, 30));
